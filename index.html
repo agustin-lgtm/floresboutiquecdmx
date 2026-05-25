@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flores Boutique CDMX · Ramos, combos &amp; arreglos a domicilio el mismo día</title>
+<meta name="description" content="Flores Boutique CDMX · Ramos buchón, combos con oso y chocolates, arreglos para eventos. Entrega el mismo día en CDMX y Estado de México.">
+<meta property="og:title" content="Flores Boutique CDMX · Flores el mismo día">
+<meta property="og:description" content="Ramos, combos y arreglos a domicilio en CDMX. Entrega same-day.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --coral:#e8748a;
+  --coral-deep:#bf4a64;
+  --coral-soft:#f4b5c1;
+  --rose-mist:#fae0e6;
+  --cream:#fcf3ec;
+  --cream-soft:#fdf8f2;
+  --cream-warm:#f5e6da;
+  --paper:#fffaf4;
+  --botanic:#5b8454;
+  --botanic-soft:#a4c39e;
+  --botanic-mist:#dce8d9;
+  --gold:#c89b3c;
+  --gold-soft:#e0c283;
+  --ink:#1c1217;
+  --ink-soft:#3a262c;
+  --ink-mute:#7a6770;
+  --line:rgba(28,18,23,.12);
+  --line-strong:rgba(28,18,23,.22);
+  --shadow-sm:0 6px 18px rgba(28,18,23,.08);
+  --shadow-md:0 22px 50px -12px rgba(28,18,23,.22);
+  --shadow-lg:0 40px 90px -22px rgba(28,18,23,.32);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased;font-feature-settings:"ss01"}
+a{color:inherit;text-decoration:none;transition:color .2s}
+.container{max-width:1280px;margin:0 auto;padding:0 32px}
+.container-narrow{max-width:920px;margin:0 auto;padding:0 32px}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--coral-deep)}
+.divider-line{display:inline-block;width:30px;height:1px;background:currentColor;vertical-align:middle;margin:0 12px;opacity:.5}
+
+/* Announce */
+.announce{background:var(--coral-deep);color:#fff;text-align:center;padding:10px 16px;font-size:12px;font-family:'JetBrains Mono',monospace;letter-spacing:.18em;text-transform:uppercase}
+.announce strong{color:var(--rose-mist);font-weight:600}
+.announce .sep{display:inline-block;width:5px;height:5px;border-radius:50%;background:#fff;vertical-align:middle;margin:0 12px;opacity:.6}
+
+/* Topbar */
+.topbar{position:sticky;top:0;left:0;right:0;z-index:100;background:rgba(255,250,244,.9);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid var(--line)}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;padding:18px 32px;max-width:1280px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:14px}
+.logo-mark{width:46px;height:46px;border-radius:50%;background:linear-gradient(155deg,var(--coral) 0%,var(--coral-deep) 100%);display:grid;place-items:center;color:#fff;font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-size:22px;letter-spacing:-.01em;box-shadow:0 6px 16px rgba(191,74,100,.32);position:relative}
+.logo-mark::after{content:"";position:absolute;inset:3px;border-radius:50%;border:1px solid rgba(255,255,255,.35)}
+.logo-text{font-family:'Cormorant Garamond';font-weight:600;font-size:22px;letter-spacing:-.008em;color:var(--ink);line-height:1}
+.logo-text small{display:block;font-family:'JetBrains Mono';font-size:9.5px;letter-spacing:.28em;color:var(--ink-mute);font-weight:500;margin-top:6px;text-transform:uppercase}
+nav.main{display:flex;gap:30px;align-items:center}
+nav.main a{font-size:13.5px;font-weight:500;color:var(--ink-soft);letter-spacing:.04em}
+nav.main a:hover{color:var(--coral-deep)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:999px;font-weight:600;font-size:13px;letter-spacing:.08em;transition:.2s;cursor:pointer;text-transform:uppercase;font-family:'JetBrains Mono',monospace}
+.btn-primary{background:var(--ink);color:var(--cream);box-shadow:0 10px 24px rgba(28,18,23,.22)}
+.btn-primary:hover{background:var(--coral-deep);transform:translateY(-1px)}
+.btn-coral{background:var(--coral);color:#fff;box-shadow:0 10px 24px rgba(232,116,138,.4)}
+.btn-coral:hover{background:var(--coral-deep);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line-strong)}
+.btn-ghost:hover{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.btn-wa{background:#25d366;color:#fff;box-shadow:0 10px 24px rgba(37,211,102,.35)}
+.btn-wa:hover{background:#1eb858;transform:translateY(-1px)}
+
+/* Hero */
+.hero{padding:80px 0 90px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;top:-200px;right:-180px;width:680px;height:680px;background:radial-gradient(circle,rgba(244,181,193,.5) 0%,transparent 65%);pointer-events:none}
+.hero::after{content:"";position:absolute;bottom:-160px;left:-120px;width:480px;height:480px;background:radial-gradient(circle,rgba(164,195,158,.28) 0%,transparent 65%);pointer-events:none}
+.hero .container{position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}
+.hero h1{font-family:'Cormorant Garamond';font-weight:500;font-size:clamp(48px,6.6vw,94px);line-height:.97;letter-spacing:-.02em;color:var(--ink);margin:24px 0 26px}
+.hero h1 em{font-style:italic;color:var(--coral-deep);font-weight:500}
+.hero .sub{font-size:18.5px;color:var(--ink-soft);max-width:540px;line-height:1.75;margin-bottom:38px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:50px}
+.hero-meta{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-top:34px;border-top:1px solid var(--line)}
+.meta-num{font-family:'Cormorant Garamond';font-style:italic;font-size:44px;font-weight:600;color:var(--coral-deep);letter-spacing:-.018em;line-height:1}
+.meta-num sup{font-size:18px;color:var(--coral);margin-left:2px;font-weight:600}
+.meta-lbl{font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-mute);margin-top:10px;font-weight:500;line-height:1.5}
+
+.hero-visual{position:relative;aspect-ratio:4/5;border-radius:280px 280px 28px 28px;overflow:hidden;background:linear-gradient(160deg,var(--rose-mist) 0%,var(--coral-soft) 60%,var(--coral) 100%);box-shadow:var(--shadow-lg)}
+.hero-visual::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 22%,rgba(255,255,255,.5) 0%,transparent 55%),radial-gradient(circle at 22% 80%,rgba(164,195,158,.32) 0%,transparent 60%)}
+.hero-visual-content{position:absolute;inset:0;padding:50px 42px;display:flex;flex-direction:column;justify-content:space-between;color:var(--ink)}
+.hv-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.hv-badge{background:rgba(28,18,23,.85);backdrop-filter:blur(10px);padding:10px 18px;border-radius:999px;font-family:'JetBrains Mono';font-size:10px;letter-spacing:.24em;text-transform:uppercase;font-weight:500;color:#fff}
+.hv-stamp{width:94px;height:94px;border-radius:50%;background:rgba(255,255,255,.7);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.8);display:grid;place-items:center;text-align:center;font-family:'Cormorant Garamond';font-style:italic;font-size:14px;color:var(--ink);font-weight:500;line-height:1.2;text-transform:uppercase;letter-spacing:.12em}
+.hv-stamp strong{display:block;font-family:'Cormorant Garamond';font-style:italic;font-size:28px;font-weight:600;color:var(--coral-deep);letter-spacing:-.015em;margin-bottom:2px;text-transform:none}
+.hv-monogram{position:absolute;top:50%;left:50%;transform:translate(-50%,-55%);font-family:'Cormorant Garamond';font-style:italic;font-size:300px;line-height:.6;color:#fff;opacity:.4;font-weight:500;letter-spacing:-.02em;pointer-events:none}
+.hv-bottom{position:relative;z-index:1}
+.hv-bottom h3{font-family:'Cormorant Garamond';font-size:36px;font-weight:500;line-height:1.08;letter-spacing:-.012em;margin-bottom:14px;font-style:italic;color:var(--ink)}
+.hv-bottom h3 em{font-style:normal;color:var(--coral-deep);font-weight:600}
+.hv-bottom p{font-size:14px;color:var(--ink-soft);line-height:1.7;max-width:340px}
+.hv-line{display:flex;align-items:center;gap:14px;margin-top:24px;padding-top:24px;border-top:1px solid rgba(28,18,23,.18);font-family:'JetBrains Mono';font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink);font-weight:500}
+.hv-line .dot{width:6px;height:6px;border-radius:50%;background:var(--coral-deep)}
+
+/* Manifesto */
+.manifesto{padding:130px 0;background:var(--rose-mist);position:relative;overflow:hidden;text-align:center}
+.manifesto::before{content:"";position:absolute;top:50%;left:50%;width:1000px;height:1000px;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(255,255,255,.5) 0%,transparent 50%);pointer-events:none}
+.manifesto .container-narrow{position:relative;z-index:1}
+.manifesto h2{font-family:'Cormorant Garamond';font-weight:500;font-style:italic;font-size:clamp(38px,5vw,64px);line-height:1.14;letter-spacing:-.018em;margin:26px auto 30px;max-width:800px;color:var(--ink)}
+.manifesto h2 em{font-style:normal;color:var(--coral-deep);font-weight:600}
+.manifesto p.lead{font-size:18px;line-height:1.78;color:var(--ink-soft);max-width:680px;margin:0 auto}
+.manifesto-sign{display:inline-flex;align-items:center;gap:16px;margin-top:38px;padding:14px 26px;background:#fff;border-radius:999px;font-family:'Cormorant Garamond';font-style:italic;font-size:18px;letter-spacing:.04em;color:var(--coral-deep);font-weight:600;box-shadow:var(--shadow-sm)}
+
+/* Section */
+.section{padding:130px 0}
+.section-head{max-width:820px;margin-bottom:60px}
+.section-head h2{font-family:'Cormorant Garamond';font-weight:500;font-size:clamp(38px,4.8vw,62px);line-height:1.04;letter-spacing:-.022em;margin:16px 0 22px;color:var(--ink)}
+.section-head h2 em{font-style:italic;color:var(--coral-deep);font-weight:600}
+.section-head p{font-size:17.5px;color:var(--ink-soft);max-width:640px;line-height:1.75}
+
+/* Categorías */
+.categorias{background:var(--cream-soft)}
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.cat-card{background:var(--paper);border-radius:24px;padding:36px 28px;border:1px solid var(--line);transition:.3s;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.cat-card::before{content:"";position:absolute;top:-60px;right:-60px;width:160px;height:160px;border-radius:50%;background:var(--rose-mist);opacity:0;transition:.3s}
+.cat-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-md);border-color:var(--coral-soft)}
+.cat-card:hover::before{opacity:.6}
+.cat-card > *{position:relative;z-index:1}
+.cat-card .num{font-family:'Cormorant Garamond';font-style:italic;font-size:62px;color:var(--coral);line-height:.7;letter-spacing:-.025em;margin-bottom:18px;font-weight:600}
+.cat-card .tag{font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--coral-deep);font-weight:600;margin-bottom:14px;display:block}
+.cat-card h3{font-family:'Cormorant Garamond';font-size:26px;font-weight:600;letter-spacing:-.012em;margin-bottom:12px;color:var(--ink);line-height:1.1;font-style:italic}
+.cat-card p{font-size:14px;color:var(--ink-soft);line-height:1.7;margin-bottom:18px;flex:1}
+.cat-card .arrow{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--coral-deep);font-weight:600}
+.cat-card .arrow:hover{color:var(--ink)}
+
+/* Best sellers */
+.best{background:linear-gradient(165deg,var(--cream-warm) 0%,var(--cream) 100%);position:relative;overflow:hidden}
+.best::before{content:"";position:absolute;top:-150px;right:-100px;width:480px;height:480px;background:radial-gradient(circle,rgba(244,181,193,.45) 0%,transparent 60%)}
+.best-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;position:relative;z-index:1}
+.best-card{background:var(--paper);border-radius:22px;padding:34px 30px;border:1px solid var(--line);transition:.3s;display:flex;flex-direction:column}
+.best-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);border-color:var(--coral)}
+.best-card .badge{display:inline-block;font-family:'JetBrains Mono';font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--rose-mist);color:var(--coral-deep);margin-bottom:18px;align-self:flex-start}
+.best-card .badge.green{background:var(--botanic-mist);color:var(--botanic)}
+.best-card .badge.gold{background:#f7e8c3;color:var(--gold)}
+.best-card h4{font-family:'Cormorant Garamond';font-size:26px;font-weight:600;letter-spacing:-.012em;margin-bottom:10px;color:var(--ink);line-height:1.1;font-style:italic}
+.best-card .desc{font-size:14px;color:var(--ink-soft);line-height:1.7;margin-bottom:auto;padding-bottom:22px}
+.best-card .price-row{display:flex;justify-content:space-between;align-items:flex-end;padding-top:20px;border-top:1px solid var(--line)}
+.best-card .price{font-family:'Cormorant Garamond';font-style:italic;font-size:30px;font-weight:600;color:var(--coral-deep);letter-spacing:-.018em;line-height:1}
+.best-card .price small{font-family:'JetBrains Mono';font-size:10px;color:var(--ink-mute);font-weight:500;letter-spacing:.1em;margin-left:4px;font-style:normal;text-transform:uppercase}
+.best-card .cta{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--coral-deep);font-weight:600}
+.best-card .cta:hover{color:var(--ink)}
+
+/* Same day delivery banda */
+.entrega{padding:120px 0;background:linear-gradient(120deg,var(--coral) 0%,var(--coral-deep) 100%);color:#fff;position:relative;overflow:hidden}
+.entrega::before{content:"";position:absolute;top:-100px;left:-100px;width:400px;height:400px;background:radial-gradient(circle,rgba(255,255,255,.18) 0%,transparent 60%)}
+.entrega-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;position:relative;z-index:1}
+.entrega .eyebrow{color:#fff;opacity:.85}
+.entrega h2{font-family:'Cormorant Garamond';font-weight:500;font-size:clamp(38px,4.6vw,58px);line-height:1.06;letter-spacing:-.022em;margin:14px 0 22px;color:#fff;font-style:italic}
+.entrega h2 em{font-style:normal;color:var(--gold-soft);font-weight:600}
+.entrega p{font-size:17px;color:rgba(255,255,255,.88);line-height:1.75;margin-bottom:28px;max-width:520px}
+.entrega-zones{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px}
+.entrega-zones span{font-family:'JetBrains Mono';font-size:11px;font-weight:500;letter-spacing:.08em;padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.22)}
+.entrega-visual{aspect-ratio:1/1;border-radius:24px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);padding:48px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;backdrop-filter:blur(8px)}
+.entrega-visual .label{font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.7);font-weight:500;margin-bottom:14px}
+.entrega-visual .stat-big{font-family:'Cormorant Garamond';font-style:italic;font-size:170px;line-height:.85;color:var(--gold-soft);font-weight:600;letter-spacing:-.04em}
+.entrega-visual .stat-big small{font-family:'Cormorant Garamond';font-style:italic;font-size:40px;color:rgba(255,255,255,.7);font-weight:500;margin-left:6px}
+.entrega-visual .stat-text{font-family:'Cormorant Garamond';font-style:italic;font-size:22px;font-weight:500;color:#fff;max-width:300px;line-height:1.3}
+
+/* Ocasiones */
+.ocasiones{background:var(--cream)}
+.oc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:10px}
+.oc-card{padding:30px 26px;background:var(--paper);border-radius:18px;border:1px solid var(--line);display:flex;flex-direction:column;gap:10px;transition:.25s}
+.oc-card:hover{border-color:var(--coral);transform:translateY(-3px);box-shadow:var(--shadow-sm)}
+.oc-card .ico{font-family:'Cormorant Garamond';font-style:italic;font-size:42px;line-height:.7;color:var(--coral-deep);font-weight:600;letter-spacing:-.025em;margin-bottom:8px}
+.oc-card h4{font-family:'Cormorant Garamond';font-size:22px;font-weight:600;color:var(--ink);letter-spacing:-.012em;line-height:1.1;font-style:italic}
+.oc-card p{font-size:13.5px;color:var(--ink-soft);line-height:1.65}
+
+/* Proceso */
+.proceso{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:54px}
+.step{padding:38px 28px 32px;background:var(--cream-soft);border:1px solid var(--line);border-radius:22px;transition:.25s;position:relative}
+.step:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:var(--coral)}
+.step .step-num{font-family:'Cormorant Garamond';font-style:italic;font-size:60px;line-height:.7;color:var(--coral);font-weight:600;letter-spacing:-.025em;margin-bottom:18px}
+.step .label{font-family:'JetBrains Mono';font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-mute);font-weight:600;margin-bottom:14px;display:block}
+.step h4{font-family:'Cormorant Garamond';font-weight:600;font-size:22px;margin-bottom:12px;letter-spacing:-.012em;color:var(--ink);font-style:italic}
+.step p{font-size:13.5px;color:var(--ink-soft);line-height:1.7}
+
+/* FAQ */
+.faq{background:var(--cream-soft)}
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.faq-item{background:var(--paper);border:1px solid var(--line);padding:30px 32px;border-radius:14px;transition:.2s}
+.faq-item:hover{border-color:var(--coral);transform:translateX(3px)}
+.faq-item .q{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:14px}
+.faq-item .q-num{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.24em;color:var(--coral-deep);font-weight:600;text-transform:uppercase;flex-shrink:0}
+.faq-item h4{font-family:'Cormorant Garamond';font-size:22px;font-weight:600;color:var(--ink);letter-spacing:-.012em;line-height:1.2;font-style:italic}
+.faq-item p{font-size:14.5px;color:var(--ink-soft);line-height:1.7}
+
+/* Contacto */
+.contacto{background:linear-gradient(165deg,var(--rose-mist) 0%,var(--cream) 100%);padding:130px 0;text-align:center;position:relative;overflow:hidden}
+.contacto::before{content:"";position:absolute;top:-200px;left:-180px;width:560px;height:560px;background:radial-gradient(circle,rgba(255,255,255,.55) 0%,transparent 60%)}
+.contacto .container-narrow{position:relative;z-index:1}
+.contacto h2{font-family:'Cormorant Garamond';font-weight:500;font-style:italic;font-size:clamp(38px,4.6vw,60px);line-height:1.08;letter-spacing:-.015em;margin:24px auto 24px;max-width:760px;color:var(--ink)}
+.contacto h2 em{font-style:normal;color:var(--coral-deep);font-weight:600}
+.contacto p{font-size:17.5px;color:var(--ink-soft);line-height:1.75;max-width:600px;margin:0 auto 40px}
+.contacto-ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+/* Footer */
+footer{background:var(--ink);color:rgba(252,243,236,.7);padding:80px 0 32px}
+.foot-grid{display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr;gap:48px;margin-bottom:54px}
+footer h5{color:var(--cream);font-family:'Cormorant Garamond';font-size:20px;font-weight:600;margin-bottom:18px;letter-spacing:-.008em;font-style:italic}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+footer a{font-size:14px;color:rgba(252,243,236,.6)}
+footer a:hover{color:var(--coral-soft)}
+.foot-bot{border-top:1px solid rgba(252,243,236,.12);padding-top:28px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:18px;font-size:13px;align-items:center}
+.foot-bot-left{font-family:'Cormorant Garamond';font-style:italic;font-size:22px;color:var(--cream);line-height:1;font-weight:600}
+.foot-bot-right{font-family:'JetBrains Mono';color:rgba(252,243,236,.5);font-size:11px;letter-spacing:.22em;text-transform:uppercase}
+
+.wa-float{position:fixed;bottom:24px;right:24px;z-index:90;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 14px 32px rgba(37,211,102,.45);animation:pulse-wa 2.4s infinite}
+@keyframes pulse-wa{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55),0 14px 32px rgba(37,211,102,.45)}70%{box-shadow:0 0 0 20px rgba(37,211,102,0),0 14px 32px rgba(37,211,102,.45)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0),0 14px 32px rgba(37,211,102,.45)}}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+
+@media (max-width:1080px){
+  .cat-grid{grid-template-columns:repeat(2,1fr)}
+  .best-grid{grid-template-columns:repeat(2,1fr)}
+  .oc-grid{grid-template-columns:repeat(2,1fr)}
+  .faq-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr 1fr;gap:36px}
+}
+@media (max-width:900px){
+  .container,.container-narrow{padding:0 22px}
+  nav.main{display:none}
+  .hero{padding:60px 0 60px}
+  .hero-grid{grid-template-columns:1fr;gap:54px}
+  .hero-meta{grid-template-columns:repeat(2,1fr);gap:18px}
+  .meta-num{font-size:32px}
+  .cat-grid,.best-grid,.oc-grid{grid-template-columns:1fr;gap:18px}
+  .steps{grid-template-columns:1fr 1fr;gap:18px}
+  .entrega-grid{grid-template-columns:1fr;gap:46px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .section{padding:88px 0}
+  .manifesto,.entrega,.contacto{padding:88px 0}
+  .hero-visual{border-radius:200px 200px 24px 24px}
+  .topbar-inner{padding:14px 22px}
+}
+@media (max-width:520px){
+  .steps,.foot-grid{grid-template-columns:1fr}
+  .hero-meta{grid-template-columns:1fr;gap:14px}
+}
+</style>
+</head>
+<body>
+
+<div class="announce">
+  <strong>🌹 ENTREGA EL MISMO DÍA</strong>
+  <span class="sep"></span>
+  CDMX &amp; Estado de México
+  <span class="sep"></span>
+  Pide antes de las 2pm
+</div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="#" class="logo">
+      <div class="logo-mark">F</div>
+      <div class="logo-text">Flores Boutique<small>CDMX · ENTREGA SAME-DAY</small></div>
+    </a>
+    <nav class="main">
+      <a href="#categorias">Categorías</a>
+      <a href="#bestsellers">Más pedidos</a>
+      <a href="#ocasiones">Ocasiones</a>
+      <a href="#entrega">Entrega</a>
+    </nav>
+    <a class="btn btn-primary" href="https://instagram.com/floresboutiquecdmx" target="_blank">
+      Pedir ahora
+    </a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Florería boutique · CDMX<span class="divider-line"></span>Same-day delivery</span>
+        <h1>Las flores que envías cuentan tu <em>historia</em>.</h1>
+        <p class="sub">Ramos clásicos, combos con peluche y chocolate, arreglos para eventos — diseñados a mano y entregados el mismo día en CDMX y Estado de México. Para cuando "te quiero" no se puede esperar a mañana.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-coral" href="https://instagram.com/floresboutiquecdmx" target="_blank">Pedir por DM</a>
+          <a class="btn btn-ghost" href="#bestsellers">Ver más pedidos</a>
+        </div>
+        <div class="hero-meta">
+          <div><div class="meta-num">24<sup>h</sup></div><div class="meta-lbl">Entrega same-day</div></div>
+          <div><div class="meta-num">2</div><div class="meta-lbl">Zonas · CDMX &amp; Edomex</div></div>
+          <div><div class="meta-num">1.3<sup>K</sup></div><div class="meta-lbl">Arreglos entregados</div></div>
+          <div><div class="meta-num">100<sup>%</sup></div><div class="meta-lbl">Hecho a mano</div></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hv-monogram">F</div>
+        <div class="hero-visual-content">
+          <div class="hv-top">
+            <div class="hv-badge">Florería · Boutique</div>
+            <div class="hv-stamp"><div><strong>FB</strong>est. CDMX</div></div>
+          </div>
+          <div class="hv-bottom">
+            <h3>Cada ramo se <em>arma a mano</em>, no se saca de bodega.</h3>
+            <p>Trabajamos con flor fresca de mercado del día. Si lo pides antes de las 2pm, llega hoy. Si no, llega mañana temprano.</p>
+            <div class="hv-line"><span class="dot"></span> Hecho a mano · Entrega same-day · CDMX</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="manifesto">
+  <div class="container-narrow">
+    <span class="eyebrow">Filosofía</span>
+    <h2>Una flor regalada vale más que un mensaje. Por eso la armamos <em>como si fuera para nosotras</em>.</h2>
+    <p class="lead">No tenemos catálogo de ramos prefabricados ni bodega con flores de hace una semana. Cada arreglo se diseña, se compone y se entrega el mismo día — para que cuando llegue, todavía tenga el aroma de la flor fresca de mercado.</p>
+    <div class="manifesto-sign">— Flores Boutique CDMX —</div>
+  </div>
+</section>
+
+<!-- Categorías -->
+<section class="section categorias" id="categorias">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Categorías</span>
+      <h2>Cuatro maneras de <em>regalar</em>.</h2>
+      <p>Cada categoría con su propia personalidad — para que el regalo que mandes sea exactamente el que tu persona necesita recibir hoy.</p>
+    </div>
+    <div class="cat-grid">
+
+      <div class="cat-card">
+        <div class="num">i</div>
+        <span class="tag">Clásicos</span>
+        <h3>Ramos &amp; bouquets</h3>
+        <p>Rosas, girasoles, tulipanes, peonías y mezclas de temporada. El regalo eterno, hecho como debe ser.</p>
+        <a href="https://instagram.com/floresboutiquecdmx" target="_blank" class="arrow">Ver ramos →</a>
+      </div>
+
+      <div class="cat-card">
+        <div class="num">ii</div>
+        <span class="tag">Tendencia</span>
+        <h3>Ramos buchón</h3>
+        <p>El ramo buchón con detalles modernos: chocolates, cigarro de chocolate, Coronita o lo que pidas. Para regalos que se ven en TikTok.</p>
+        <a href="https://instagram.com/floresboutiquecdmx" target="_blank" class="arrow">Ver buchones →</a>
+      </div>
+
+      <div class="cat-card">
+        <div class="num">iii</div>
+        <span class="tag">Combos</span>
+        <h3>Combos completos</h3>
+        <p>Ramo + oso de peluche + chocolates en una sola entrega. El paquete que dice "lo pensé en grande" sin tener que coordinarlo tú.</p>
+        <a href="https://instagram.com/floresboutiquecdmx" target="_blank" class="arrow">Ver combos →</a>
+      </div>
+
+      <div class="cat-card">
+        <div class="num">iv</div>
+        <span class="tag">Eventos</span>
+        <h3>Eventos &amp; corporativos</h3>
+        <p>Arreglos para mesas, centros de evento, oficinas y activaciones de marca. Cotización personalizada según tu día.</p>
+        <a href="https://instagram.com/floresboutiquecdmx" target="_blank" class="arrow">Cotizar evento →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Best sellers -->
+<section class="section best" id="bestsellers">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Más pedidos</span>
+      <h2>Los regalos que <em>siempre funcionan</em>.</h2>
+      <p>Lo que más nos piden cada semana — los favoritos validados por las mejores ocasiones del último año.</p>
+    </div>
+    <div class="best-grid">
+
+      <div class="best-card">
+        <span class="badge">★ Top 1</span>
+        <h4>Combo Oso + Ramo + Chocolates</h4>
+        <p class="desc">Oso de peluche tamaño mediano (60cm), ramo de 12 rosas rojas y caja de chocolates surtidos. El paquete que no falla en cumpleaños, aniversarios y "perdón".</p>
+        <div class="price-row">
+          <div class="price">$899<small>MXN</small></div>
+          <a href="https://instagram.com/floresboutiquecdmx" target="_blank" class="cta">Pedir →</a>
+        </div>
+      </div>
+
+      <div class="best-card">
+        <span class="badge gold">Tendencia</span>
+        <h4>Ramo Buchón Premium</h4>
+        <p class="desc">Ramo estilo buchón con 24 rosas, follaje verde fresco, detalles de billete simulado o Coronita. Para regalos que se publican y se comparten.</p>
+        <div class="price-row">
+          <div class="price">$1,250<small>MXN</small></div>
+          <a href="https://instagram.com/floresboutiquecdmx" target="_blank" class="cta">Pedir →</a>
+        </div>
+      </div>
+
+      <div class="best-card">
+        <span class="badge green">Clásico</span>
+        <h4>Ramo de 24 Rosas</h4>
+        <p class="desc">Dos docenas de rosas premium, presentación con papel boutique y listón. El regalo que nunca se equivoca — para cualquier ocasión, cualquier persona.</p>
+        <div class="price-row">
+          <div class="price">$750<small>MXN</small></div>
+          <a href="https://instagram.com/floresboutiquecdmx" target="_blank" class="cta">Pedir →</a>
+        </div>
+      </div>
+
+      <div class="best-card">
+        <span class="badge">Premium</span>
+        <h4>Caja de Rosas Forever</h4>
+        <p class="desc">Caja decorativa con 30 rosas en arreglo circular tipo Venus ET Fleur. Estética minimalista que se ve igual que en Instagram.</p>
+        <div class="price-row">
+          <div class="price">$1,650<small>MXN</small></div>
+          <a href="https://instagram.com/floresboutiquecdmx" target="_blank" class="cta">Pedir →</a>
+        </div>
+      </div>
+
+      <div class="best-card">
+        <span class="badge green">Suscripción</span>
+        <h4>Ramo del Mes</h4>
+        <p class="desc">Cuatro entregas, una por semana, durante un mes. Ramos rotativos según temporada. Para regalarte a ti misma o sorprender a alguien con consistencia.</p>
+        <div class="price-row">
+          <div class="price">$2,400<small>MXN</small></div>
+          <a href="https://instagram.com/floresboutiquecdmx" target="_blank" class="cta">Suscribir →</a>
+        </div>
+      </div>
+
+      <div class="best-card">
+        <span class="badge gold">Express</span>
+        <h4>Mini Ramo Sorpresa</h4>
+        <p class="desc">Ramo pequeño curado del día con la flor más fresca que tengamos. Perfecto para "te pensé hoy" o detalle entre semana.</p>
+        <div class="price-row">
+          <div class="price">$450<small>MXN</small></div>
+          <a href="https://instagram.com/floresboutiquecdmx" target="_blank" class="cta">Pedir →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Same Day Delivery -->
+<section class="entrega" id="entrega">
+  <div class="container">
+    <div class="entrega-grid">
+      <div>
+        <span class="eyebrow">Entrega Same-Day</span>
+        <h2>Si lo pides antes de las 2pm, <em>llega hoy</em>.</h2>
+        <p>Cubrimos toda la CDMX y zona conurbada del Estado de México. Sin horarios de oficina, sin "te lo mando mañana" — porque las flores son momento, no logística. Entregamos directo a tu persona, con tarjeta personalizada incluida.</p>
+        <div class="entrega-zones">
+          <span>Roma · Condesa</span>
+          <span>Polanco · Anzures</span>
+          <span>Del Valle</span>
+          <span>Coyoacán</span>
+          <span>Santa Fe</span>
+          <span>Interlomas</span>
+          <span>Más zonas →</span>
+        </div>
+        <a class="btn btn-primary" href="https://instagram.com/floresboutiquecdmx" target="_blank">Cotizar mi entrega →</a>
+      </div>
+      <div class="entrega-visual">
+        <div>
+          <span class="label">Pedidos antes de las</span>
+          <div class="stat-big">2<small>pm</small></div>
+        </div>
+        <div class="stat-text">"Llegan hoy mismo. Después de las 2pm, primera entrega de mañana."</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Ocasiones -->
+<section class="section ocasiones" id="ocasiones">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Para cada ocasión</span>
+      <h2>Ocho razones para <em>mandar flores</em>.</h2>
+      <p>Cualquier excusa es buena. Cualquier día es el día. Cualquier "te quiero" merece llegar con flores frescas.</p>
+    </div>
+    <div class="oc-grid">
+      <div class="oc-card"><div class="ico">i</div><h4>Cumpleaños</h4><p>El detalle que convierte el día en momento. Combos, ramos buchón o clásicos.</p></div>
+      <div class="oc-card"><div class="ico">ii</div><h4>Aniversario</h4><p>Rosas rojas premium o el ramo favorito de tu pareja con detalle personalizado.</p></div>
+      <div class="oc-card"><div class="ico">iii</div><h4>San Valentín</h4><p>Reservamos con anticipación — la fecha más fuerte del año. Pide con 1 semana.</p></div>
+      <div class="oc-card"><div class="ico">iv</div><h4>10 de mayo</h4><p>Día de las madres. Combos especiales y ramos elaborados específicos para mamá.</p></div>
+      <div class="oc-card"><div class="ico">v</div><h4>Día del padre</h4><p>Sí, también para papá. Plantas o arreglos sobrios sin tantos colores chillones.</p></div>
+      <div class="oc-card"><div class="ico">vi</div><h4>Graduaciones</h4><p>Ramos clásicos con flor blanca o pastel — entrega directa al venue si nos avisas.</p></div>
+      <div class="oc-card"><div class="ico">vii</div><h4>Bodas &amp; XV</h4><p>Cotización personalizada para arreglos de mesa, novia y centros de evento.</p></div>
+      <div class="oc-card"><div class="ico">viii</div><h4>Solo porque sí</h4><p>El mejor de los motivos. No esperes una fecha — manda hoy.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Proceso -->
+<section class="section proceso">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Cómo pedir</span>
+      <h2>Cuatro pasos hasta su <em>sorpresa</em>.</h2>
+      <p>Del primer mensaje a la cara de tu persona recibiendo el ramo — proceso simple, sin fricción.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">i</div>
+        <span class="label">Paso 01</span>
+        <h4>DM o WhatsApp</h4>
+        <p>Mándanos: tipo de arreglo o foto de referencia, dirección de entrega, fecha y hora deseada. Te cotizamos en menos de 1 hora hábil.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">ii</div>
+        <span class="label">Paso 02</span>
+        <h4>Diseño &amp; pago</h4>
+        <p>Confirmamos detalles y mandamos foto del arreglo antes de salir. Pagas por transferencia, depósito o link de pago.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">iii</div>
+        <span class="label">Paso 03</span>
+        <h4>Salida &amp; tracking</h4>
+        <p>Te avisamos cuando sale del taller. Si pides antes de las 2pm, llega el mismo día. Después, primera hora de mañana.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">iv</div>
+        <span class="label">Paso 04</span>
+        <h4>Entrega &amp; foto</h4>
+        <p>Entregamos directo a tu persona con tarjeta personalizada. Te mandamos foto de confirmación con la sorpresa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Lo que más <em>preguntan</em>.</h2>
+      <p>Dudas comunes antes de hacer el primer pedido. Si tu pregunta no está aquí, escríbenos directo.</p>
+    </div>
+    <div class="faq-grid">
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">01</span><h4>¿Cuánto cuesta la entrega?</h4></div>
+        <p>Dentro de CDMX (zonas centro/oeste): incluida en pedidos arriba de $500. Para Estado de México y zonas alejadas, cobramos entre $80-$200 según distancia. Te cotizamos exacto al pedir.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">02</span><h4>¿Hasta qué hora reciben pedidos para hoy?</h4></div>
+        <p>Hasta las 2pm para entrega same-day. Después de esa hora, primera entrega de mañana (entre 9-12am típicamente).</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">03</span><h4>¿Puedo pedir un diseño que vi en otro lado?</h4></div>
+        <p>Sí — mándanos foto de referencia y te cotizamos. Hacemos versiones personalizadas con el mismo estilo o exactamente igual si la flor está disponible.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">04</span><h4>¿Cómo pago?</h4></div>
+        <p>Transferencia bancaria, depósito en OXXO, link de pago Mercado Pago o tarjeta. Para pedidos arriba de $2,000 pedimos 50% de anticipo y resto contra entrega.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">05</span><h4>¿La persona puede no estar para recibir?</h4></div>
+        <p>Si no contesta, intentamos llamar o esperamos 15 min. Si sigue sin responder, lo dejamos con vecino, recepción o reagendamos para el día siguiente sin costo extra (1 vez).</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">06</span><h4>¿Hacen eventos grandes?</h4></div>
+        <p>Sí, bodas, XV, eventos corporativos, activaciones. Cotización personalizada con mínimo 2 semanas de anticipación para producción a la medida.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Contacto -->
+<section class="contacto">
+  <div class="container-narrow">
+    <span class="eyebrow">Pedir ahora</span>
+    <h2>Tu detalle merece <em>llegar hoy</em>.</h2>
+    <p>Mándanos por DM o WhatsApp: idea del arreglo, dirección y fecha de entrega. Te cotizamos en menos de 1 hora hábil y armamos contigo cada detalle.</p>
+    <div class="contacto-ctas">
+      <a class="btn btn-coral" href="https://instagram.com/floresboutiquecdmx" target="_blank">DM en Instagram</a>
+      <a class="btn btn-wa" href="https://wa.me/52XXXXXXXXXX?text=Hola%20Flores%20Boutique%2C%20quiero%20pedir%20un%20arreglo">WhatsApp</a>
+      <a class="btn btn-ghost" href="https://facebook.com/floresboutiquecdmx" target="_blank">Facebook</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:18px">
+          <div style="width:46px;height:46px;border-radius:50%;background:linear-gradient(155deg,var(--coral) 0%,var(--coral-deep) 100%);display:grid;place-items:center;color:#fff;font-family:'Cormorant Garamond';font-style:italic;font-size:22px;font-weight:600">F</div>
+          <div style="font-family:'Cormorant Garamond';font-weight:600;font-size:22px;color:var(--cream);line-height:1">Flores Boutique<small style="display:block;font-family:'JetBrains Mono';font-size:9.5px;letter-spacing:.28em;color:rgba(252,243,236,.45);font-weight:500;margin-top:6px;text-transform:uppercase">CDMX · SAME-DAY DELIVERY</small></div>
+        </div>
+        <p style="font-size:14px;line-height:1.7;max-width:340px;color:rgba(252,243,236,.55)">Florería boutique con entrega el mismo día en CDMX y Estado de México. Ramos hechos a mano con flor fresca de mercado del día.</p>
+      </div>
+      <div>
+        <h5>Categorías</h5>
+        <ul>
+          <li><a href="#categorias">Ramos clásicos</a></li>
+          <li><a href="#categorias">Ramos buchón</a></li>
+          <li><a href="#categorias">Combos</a></li>
+          <li><a href="#categorias">Eventos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Ocasiones</h5>
+        <ul>
+          <li><a href="#ocasiones">Cumpleaños</a></li>
+          <li><a href="#ocasiones">Aniversario</a></li>
+          <li><a href="#ocasiones">San Valentín</a></li>
+          <li><a href="#ocasiones">Día de las madres</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contacto</h5>
+        <ul>
+          <li><a href="https://instagram.com/floresboutiquecdmx" target="_blank">Instagram</a></li>
+          <li><a href="https://facebook.com/floresboutiquecdmx" target="_blank">Facebook</a></li>
+          <li><a href="#entrega">Zonas de entrega</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <div class="foot-bot-left">Flores Boutique CDMX · © 2026</div>
+      <div class="foot-bot-right">Same-day delivery · CDMX &amp; Edomex</div>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://instagram.com/floresboutiquecdmx" target="_blank" aria-label="Instagram">
+  <svg viewBox="0 0 24 24" style="fill:#fff"><path d="M12 2.16c3.2 0 3.58 0 4.85.07 1.17.05 1.8.25 2.23.42.56.22.96.48 1.38.9.42.42.68.82.9 1.38.17.42.37 1.06.42 2.23.06 1.27.07 1.65.07 4.85s0 3.58-.07 4.85c-.05 1.17-.25 1.8-.42 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.17-1.06.37-2.23.42-1.27.06-1.65.07-4.85.07s-3.58 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.42-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.17-.42-.37-1.06-.42-2.23C2.17 15.58 2.16 15.2 2.16 12s0-3.58.07-4.85c.05-1.17.25-1.8.42-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.17 1.06-.37 2.23-.42C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.71-2.13 1.38-.67.67-1.08 1.34-1.38 2.13-.3.76-.5 1.64-.56 2.91C.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.71 1.46 1.38 2.13.67.67 1.34 1.08 2.13 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.3 1.46-.71 2.13-1.38.67-.67 1.08-1.34 1.38-2.13.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91-.3-.79-.71-1.46-1.38-2.13-.67-.67-1.34-1.08-2.13-1.38-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 100 12.32 6.16 6.16 0 000-12.32zm0 10.16a4 4 0 110-8 4 4 0 010 8zm6.41-10.4a1.44 1.44 0 11-2.88 0 1.44 1.44 0 012.88 0z"/></svg>
+</a>
+
+</body>
+</html>
